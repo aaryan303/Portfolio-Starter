@@ -194,3 +194,27 @@ footer {
     opacity: 1;
     transform: translateY(0);
 }
+
+/* Page load animation */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#hero h1 {
+    animation: slideUp 0.8s ease-out;
+}
+
+#hero p {
+    animation: slideUp 0.8s ease-out 0.2s both;
+}
+
+#hero .cta-btn {
+    animation: slideUp 0.8s ease-out 0.4s both;
+}
